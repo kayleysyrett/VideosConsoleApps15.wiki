@@ -1,31 +1,31 @@
-Wiki Home Page: Student Name ID: 21900000
+# Wiki Home Page: Kayley Syrett ID: 22027978
 
 [Watch this Video on How to Create Your Wiki Pages](https://www.youtube.com/watch?v=pGLc8avz4e8&feature=youtu.be)
 
-Course: BSc Cyber Security
+## Course: BSc Computing & Web Development 
 
-A paragraph of your interests in computing and why you enrolled in your course
+I have decided to study this degree as I completed a digital marketing apprenticeship  in 2019 and found that I had a keen interest in website development. I would like to build on the skills I have already acquired in marketing and would like to take my career further within the digital industry. 
 
-CO453 Lesson : Tue 10:30 Nick
+## CO453 Lesson : Thurs 10:30 Derek
 
-Course Work Assessment Part A
+## Course Work Assessment Part A
 
-App01: Distance Converter
+[App01: Distance Converter]()
 
-App02: BMI Calculator
+[App02: BMI Calculator]()
 
-App03: Student Marks
+[App03: Student Marks]()
 
-App04: Social Network
+[App04: Social Network]()
 
-App05: RPS Game
+[App05: RPS Game]()
 
-Course Work Assessment Part B
+## Course Work Assessment Part B
 
-App06: RPS GUI Form
+[App06: RPS GUI Form]()
 
-App07: Foxes & Rabbits
+[App07: Foxes & Rabbits]()
 
-Course Work Assessment Part C
+## Course Work Assessment Part C
 
-App08: Web Stock Manager
+[App08: Web Stock Manager]()
