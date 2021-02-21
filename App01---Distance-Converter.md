@@ -41,6 +41,11 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test6.JPG
 https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test7.JPG
 https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test8.JPG
+https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test9.JPG
+https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test10.JPG
+https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test11.JPG
+https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test12.JPG
+
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
@@ -55,12 +60,12 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 | 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | ok |
 | 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
 | 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 0.99940014 | Not ok |
-| 08 | Metres to Miles| metres = 3218.69 | 2.0 | 1.99880649 | Not ok |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | ok |
+| 08 | Metres to Miles| metres = 3218.69 | 2.0 | 2.0| ok |
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
 | 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | ok |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | ok |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
