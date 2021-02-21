@@ -70,7 +70,7 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 | 03 | Invalid number | choice = "miles" | Error Message | miles | Error message |Ok
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
+1. Reset feature, so that the user can start program again without having to close and then restart the program
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
