@@ -40,6 +40,7 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test5.JPG
 https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test6.JPG
 https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test7.JPG
+https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test8.JPG
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
@@ -65,8 +66,8 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message | 1.0m | no error message |
-| 02 | Invalid unit | choice = 55 | Error Message | 55 | no error message |
-| 03 | Invalid number | choice = "miles" | Error Message | miles |no error message |
+| 02 | Invalid unit | choice = 55 | Error Message | 55 | Error message |Ok
+| 03 | Invalid number | choice = "miles" | Error Message | miles | Error message |Ok
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
