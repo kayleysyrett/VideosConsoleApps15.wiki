@@ -71,7 +71,7 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Reset feature, so that the user can start program again without having to close and then restart the program
-2. Improvement, Extension or limitation
+2. Add more distance method choices for the user to convert 
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
