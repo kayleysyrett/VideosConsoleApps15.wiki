@@ -29,8 +29,7 @@ The Application should:
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ## Design: UML Class Diagram (10 Marks)
 *Completed UML Class Diagram*
-![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Classes.jpg)
-
+https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Classes.jpg
 *This was completed in Visual Studio which cannot display the relationships and therefore gets less marks (2) than the same diagram completed in Visual Paradigm.*
 ## Testing: Screen Shots (16 Marks)
 https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01.Test.PNG
