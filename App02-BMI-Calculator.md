@@ -41,8 +41,9 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace these examples*    
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+*Uploaded testing - KS*
+https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Testing.JPG
+  
 ### Web Screen Shots (12 Marks)
 *Please replace these examples*    
 
