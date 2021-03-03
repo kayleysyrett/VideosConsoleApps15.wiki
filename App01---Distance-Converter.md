@@ -77,5 +77,5 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 1. Reset feature, so that the user can start program again without having to close and then restart the program
 2. Add more distance method choices for the user to convert 
 3. Feature to convert between metric & imperial
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+4. Add further information such as distances between locations i.e. postcodes
+5. Add a web front to the application
