@@ -45,6 +45,10 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Testing.JPG
   
 ### Web Screen Shots (12 Marks)
+
+*Uploaded testing KS*
+https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Testing2.JPG
+
 *Please replace these examples*    
 
 <img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
