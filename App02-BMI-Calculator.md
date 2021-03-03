@@ -71,18 +71,18 @@ Black Box Testing - KS
 | 06 | Metric Overweight    | 84kg 167cm       | 29 | 30 |  / |
 | 07 | Metric Obese         | 70kg 152cm       | 30 | 30 | ok |
 | 08 | Metric Obese         | 81kg 154cm       | 34 | 34 | ok |
-| 09 | Metric Obese 2       | 93kg 152cm       | 35 | | |
-| 10 | Metric Obese 2       | 95kg 154cm       | 39 | | |
-| 11 | Metric Obese 3       | 93kg 152cm       | 40 | | |
-| 12 | Metric Obese 3       | 97kg 152cm       | 42 | | |
-| 13 | Imperial Underweight | 100lbs 6ft 4inch | 12 | | |
-| 14 | Imperial Underweight | 100lbs 5ft 2inch | 18 | | |
-| 15 | Imperial Healthy     | 105lbs 5ft 3inch | 18 | | |
-| 16 | Imperial Healthy     | 145lbs 5ft 4inch | 24 | | |
-| 17 | Imperial Overweight  | 130lbs 5ft 0inch | 25 | | |
-| 18 | Imperial Overweight  | 155lbs 5ft 1inch | 29| | |
-| 19 | Imperial Obese       | 165lbs 5ft 2inch | 30 | | |
-| 20 | Imperial Obese       | 180lbs 5ft 1inch | 34 | | |
+| 09 | Metric Obese 2       | 84kg 154cm       | 35 | 35 | ok |
+| 10 | Metric Obese 2       | 95kg 154cm       | 39 | 39 | ok |
+| 11 | Metric Obese 3       | 93kg 152cm       | 40 | 40 | ok |
+| 12 | Metric Obese 3       | 97kg 152cm       | 42 | 42 | ok |
+| 13 | Imperial Underweight | 100lbs 6ft 4inch | 12 | 12 | ok |
+| 14 | Imperial Underweight | 100lbs 5ft 2inch | 18 | 18 | ok |
+| 15 | Imperial Healthy     | 105lbs 5ft 3inch | 18 | 18 | ok |
+| 16 | Imperial Healthy     | 145lbs 5ft 4inch | 24 | 24 | ok |
+| 17 | Imperial Overweight  | 130lbs 5ft 0inch | 25 | 25 | ok |
+| 18 | Imperial Overweight  | 155lbs 5ft 1inch | 29 | 29 | ok |
+| 19 | Imperial Obese       | 165lbs 5ft 2inch | 30 | 30 | ok |
+| 20 | Imperial Obese       | 180lbs 5ft 1inch | 34 | 34 | ok |
 | 21 | Imperial Obese 2     | 215lbs 5ft 5inch | 35 | | |
 | 22 | Imperial Obese 2     | 215lbs 5ft 2inch | 39 | | |
 | 23 | Imperial Obese 3     | 205lbs 5ft 0 inch| 40 | | |
