@@ -90,8 +90,8 @@ Black Box Testing - KS
  
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Include links for the user to access further information about their health status after using the calculator
+2. Reset feature, so that the user can start program again without having to close and then restart the program
+3. Should include further options for the user to add their age, gender etc.
+4. Add an error message for when a user inputs the incorrect information, currently it doesn't advise the user of the error and does not reset the program
+5. Condense the WHO Message or change it so that it appears on more than one line. 
