@@ -58,8 +58,38 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests* 
+
+Black Box Testing - KS
+
+## Valid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Metric Underweight   | 45kg 193cm | 12 | | |
+| 02 | Metric Underweight   | 45kg 157cm | 18| | |
+| 03 | Metric Healthy       | 47kg 160cm | 18 | | |
+| 04 | Metric Healthy       | 90kg 193cm | 24 |  | |
+| 05 | Metric Overweight    | 59kg 152cm | 25 | | |
+| 06 | Metric Overweight    | 84kg 167cm | 29| | |
+| 07 | Metric Obese         | 70kg 152cm | 30| | |
+| 08 | Metric Obese         | 97kg 180cm | 34 | | |
+| 09 | Metric Obese 2       | 93kg 152cm | 35| | |
+| 10 | Metric Obese 2       | 95kg 154cm | 39 | | |
+| 11 | Metric Obese 3       | 93kg 152cm | 40| | |
+| 12 | Metric Obese 3       | 97kg 152cm | 42| | |
+| 13 | Imperial Underweight | miles = 1.0 | 5280 | 5280 | ok |
+| 14 | Imperial Underweight | miles = 2.0 | 10560 | 10560 | ok |
+| 15 | Imperial Healthy     | feet = 5280 | 1.0 | 1.0 | ok |
+| 16 | Imperial Healthy     | feet = 10560 | 2.0 | 2.0 | ok |
+| 17 | Imperial Overweight  | miles = 1.0 | 1609.34 | 1609.34 | ok |
+| 18 | Imperial Overweight  | miles = 2.0 | 3218.69 | 3218.69 | ok |
+| 19 | Imperial Obese       | metres = 1609.34 | 1.0 | 1.0 | ok |
+| 20 | Imperial Obese       | metres = 3218.69 | 2.0 | 2.0| ok |
+| 21 | Imperial Obese 2     | metres = 1.0 | 3.28084 | 3.28084 | ok |
+| 22 | Imperial Obese 2     | metres = 2.0 | 6.56168 | 6.56168 | ok |
+| 23 | Imperial Obese 3     | feet = 3.28084 | 1.0 | 1.0 | ok |
+| 24 | Imperial Obese 3     | feet = 6.56168 | 2.0 | 2.0 | ok |   
+ 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
