@@ -63,14 +63,14 @@ https://github.com/kayleysyrett/VideosConsoleApps15/blob/master/ConsoleAppProjec
 Black Box Testing - KS
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Metric Underweight   | 45kg 193cm       | 12 | | |
-| 02 | Metric Underweight   | 45kg 157cm       | 18 | | |
-| 03 | Metric Healthy       | 47kg 160cm       | 18 | | |
-| 04 | Metric Healthy       | 90kg 193cm       | 24 |  | |
-| 05 | Metric Overweight    | 59kg 152cm       | 25 | | |
-| 06 | Metric Overweight    | 84kg 167cm       | 29 | | |
-| 07 | Metric Obese         | 70kg 152cm       | 30 | | |
-| 08 | Metric Obese         | 97kg 180cm       | 34 | | |
+| 01 | Metric Underweight   | 45kg 193cm       | 12 | 12 | ok |
+| 02 | Metric Underweight   | 45kg 157cm       | 18 | 18 | ok |
+| 03 | Metric Healthy       | 47kg 160cm       | 18 | 18 | ok |
+| 04 | Metric Healthy       | 90kg 193cm       | 24 | 24 | ok |
+| 05 | Metric Overweight    | 59kg 152cm       | 25 | 25 | ok |
+| 06 | Metric Overweight    | 84kg 167cm       | 29 | 30 |  / |
+| 07 | Metric Obese         | 70kg 152cm       | 30 | 30 | ok |
+| 08 | Metric Obese         | 81kg 154cm       | 34 | 34 | ok |
 | 09 | Metric Obese 2       | 93kg 152cm       | 35 | | |
 | 10 | Metric Obese 2       | 95kg 154cm       | 39 | | |
 | 11 | Metric Obese 3       | 93kg 152cm       | 40 | | |
