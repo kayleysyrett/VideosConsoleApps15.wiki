@@ -83,10 +83,10 @@ Black Box Testing - KS
 | 18 | Imperial Overweight  | 155lbs 5ft 1inch | 29 | 29 | ok |
 | 19 | Imperial Obese       | 165lbs 5ft 2inch | 30 | 30 | ok |
 | 20 | Imperial Obese       | 180lbs 5ft 1inch | 34 | 34 | ok |
-| 21 | Imperial Obese 2     | 215lbs 5ft 5inch | 35 | | |
-| 22 | Imperial Obese 2     | 215lbs 5ft 2inch | 39 | | |
-| 23 | Imperial Obese 3     | 205lbs 5ft 0 inch| 40 | | |
-| 24 | Imperial Obese 3     | 215lbs 5ft 0 inch| 42 | | |   
+| 21 | Imperial Obese 2     | 215lbs 5ft 5inch | 35 | 35 | ok |
+| 22 | Imperial Obese 2     | 215lbs 5ft 2inch | 39 | 39 | ok |
+| 23 | Imperial Obese 3     | 205lbs 5ft 0 inch| 40 | 40 | ok |
+| 24 | Imperial Obese 3     | 215lbs 5ft 0 inch| 42 | 42 | ok |   
  
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
